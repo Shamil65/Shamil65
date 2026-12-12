@@ -1,68 +1,62 @@
-<div align="center">
+# Шамиль Зиганшин
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:8b5cf6&height=150&section=header&text=%D0%97%D0%B8%D0%B3%D0%B0%D0%BD%D1%88%D0%B8%D0%BD%20%D0%A8%D0%B0%D0%BC%D0%B8%D0%BB%D1%8C&fontSize=44&fontColor=ffffff&fontAlignY=34&desc=ML%20%C2%B7%20Data%20Science%20%C2%B7%20Computer%20Vision&descSize=18&descAlignY=52" alt="banner">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=8B5CF6&center=true&vCenter=true&width=700&height=36&lines=ML+%2F+Data+Science+%2F+CV;%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB%D0%B8%D1%81%D1%82+%D1%85%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD%D0%B0+%C2%AB%D0%A2%D0%BE%D1%87%D0%BA%D0%B0+%D1%81%D0%B1%D0%BE%D1%80%D0%BA%D0%B8%C2%BB;LLM+%C2%B7+RAG+%C2%B7+Embeddings;%D0%9F%D0%B8%D1%88%D1%83+%D0%B0%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC%D1%8B+ML+%D1%81+%D0%BD%D1%83%D0%BB%D1%8F" alt="typing">
+**Машинное обучение, компьютерное зрение и инженерия данных** · Уфа
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![XGBoost](https://img.shields.io/badge/XGBoost-1A6BB5?style=flat-square&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-2E8B57?style=flat-square&logoColor=white)
-![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square&logoColor=black)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-00B3B3?style=flat-square&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+[Достижения](#достижения) · [Проекты](#проекты) · [Технологический стек](#технологический-стек) · [Telegram](https://t.me/shamil3310)
 
-[![Telegram](https://img.shields.io/badge/Telegram-@shamil3310-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/shamil3310)
+## Обо мне
 
-</div>
+Два года работаю с данными. Строю ETL-пайплайны в Airflow, поддерживаю хранилище и готовлю отчёты в Power BI. Развиваюсь в машинном обучении, компьютерном зрении и разработке ИИ-агентов.
 
-## 👋 Обо мне
+Чтобы разобраться в устройстве алгоритмов, реализую модели на NumPy и сравниваю результаты с scikit-learn.
 
-Меня зовут Шамиль, я из Уфы. Два года работаю с данными: строю ETL-пайплайны на Airflow, поддерживаю хранилище данных и делаю отчёты в Power BI. Этот опыт научил меня главному: данные ценны, только когда им можно доверять.
+## Достижения
 
-Сейчас развиваюсь в машинном обучении. Мне важно понимать, что происходит внутри алгоритма, поэтому я не просто вызываю `fit()`, а пишу модели с нуля на NumPy и сверяю результат с scikit-learn.
+### 1-е место · Всероссийский хакатон «Кибер 102»
 
-## 🔭 Что мне интересно
+*2026 · Кейс ООО «КСТ Энерго Инжиниринг»*
 
-- Классическое машинное обучение и то, как алгоритмы устроены изнутри
-- Компьютерное зрение: детекция объектов
-- LLM-агенты и прикладные ИИ-сервисы
-- Работа с данными: от сбора и очистки до моделей и отчётов
+В команде разработали прототип для осмотра промышленных насосов со смартфона. Он объединяет интерактивную 3D-модель насоса и компьютерное зрение для обнаружения ржавчины, трещин и следов масла.
 
-## 🏆 Достижения
+[О хакатоне](https://str.uust.ru/news/9933)
 
-**🥇 1-е место · «Кибер 102»** · 2026\
-*Кейс ООО «КСТ Энерго Инжиниринг»*
+### 1-е место · Инженерный хакатон УГНТУ
 
-Разработали прототип для осмотра промышленных насосов со смартфона. Он объединяет 3D-модель насоса и компьютерное зрение для обнаружения ржавчины, трещин и следов масла.
+*2026 · «Приоритет 2030» · Кейс «Моделирование свойств битумов» от ПАО АНК «Башнефть»*
 
-**Технологии** — AR/CV, Three.js, Python, PyTorch, YOLO, OpenCV, Flask, PostgreSQL.
+Отвечал за анализ данных. По результатам лабораторных испытаний команда обучила модели прогнозировать свойства дорожного битума и использовала их, чтобы подобрать состав добавок под несколько требований одновременно.
 
-**🥇 1-е место · Инженерный хакатон УГНТУ** · 2026\
-*«Приоритет 2030» · кейс «Моделирование свойств битумов» от ПАО АНК «Башнефть»*
+[Код и результаты](https://github.com/Shamil65/Chemistry-Hackathon) · [Анонс УГНТУ](https://t.me/usptu_official/30908)
 
-Обучили модель на данных лабораторных испытаний, чтобы прогнозировать, как сочетания добавок и их дозировки меняют свойства дорожного битума. С её помощью подбирали рецепт под несколько требований одновременно.
+### Диплом I степени · Конференция УГНТУ «Актуальные проблемы науки и техники»
 
-**Технологии** — Python, pandas, NumPy, scikit-learn (Ridge, k-NN, Gradient Boosting, Extra Trees), Matplotlib, Jupyter.
+*2026 · Доклад о детекции оружия на изображениях с помощью YOLOv8*
 
-**🥇 1-е место · Детекция оружия на изображениях (YOLOv8) · диплом I степени.** Руководил командой из трёх человек, выступил с докладом на конференции УГНТУ. [Диплом](https://github.com/Shamil65/Shamil65/blob/main/certificates/diplom-yolov8-2026.pdf)
+Руководил командой из трёх человек и представил доклад. В репозитории проекта собраны локальное обучение модели и браузерное демо.
 
-**Хакатон «Точка сборки» (Сбер, GigaCowork), 2026 · финалист.** Был капитаном команды и Lead ML Engineer. Мы разработали ИИ-агента на GigaChat, который собирает программы обучения. [Сертификат](https://github.com/Shamil65/Shamil65/blob/main/certificates/tochka-sborki-2026.pdf)
+[Диплом](certificates/diplom-yolov8-2026.pdf) · [Код](https://github.com/Shamil65/weapon-detection-yolov8) · [Демо](https://shamil65.github.io/weapon-detection-yolov8/)
 
-## 📌 Проекты
+### Топ-10 команд · Продуктовый хакатон «Точка сборки»
 
-| Проект | О чём |
-|---|---|
-| [**ml_study**](https://github.com/Shamil65/ml_study) | Алгоритмы машинного обучения с нуля, теория и конспекты |
-| [**Algorithms**](https://github.com/Shamil65/Algorithms) | Решения задач по алгоритмам на Python |
+*2026 · Кейс GigaCowork (группа Сбер)*
 
-## 📬 Связь
+Капитан команды BashSquad и Lead ML Engineer. Разработали ИИ-агента на GigaChat, который помогает методисту составлять учебные программы, практикумы и тесты.
 
-Пишите в [Telegram](https://t.me/shamil3310): отвечу на вопросы по проектам и открыт к предложениям по ML и работе с данными.
+[Сертификат финалиста](certificates/tochka-sborki-2026.pdf) · [Код проекта](https://github.com/Shamil65/giga-education-agent)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:8b5cf6&height=90&section=footer" width="100%" alt="footer">
+## Проекты
+
+| Репозиторий | Что в нём |
+| --- | --- |
+| [**ml_study**](https://github.com/Shamil65/ml_study) | Реализации алгоритмов машинного обучения на NumPy, конспекты и разборы |
+| [**Algorithms**](https://github.com/Shamil65/Algorithms) | Решения задач по алгоритмам и структурам данных на Python |
+
+## Технологический стек
+
+| Направление | Инструменты |
+| --- | --- |
+| **Анализ данных и классическое ML** | Python, pandas, NumPy, scikit-learn, CatBoost, LightGBM, XGBoost, Jupyter, Matplotlib |
+| **Компьютерное зрение** | PyTorch, YOLOv8, OpenCV, ONNX Runtime Web |
+| **Инженерия данных и аналитика** | SQL, PostgreSQL, Apache Airflow, Docker, Power BI |
+| **ИИ-агенты** | GigaChat, LLM API |
+| **Веб и 3D** | JavaScript, Three.js, Flask |
