@@ -64,13 +64,6 @@
 
 [Репозиторий](https://github.com/Shamil65/giga-education-agent) · [Сертификат финалиста](https://github.com/Shamil65/Shamil65/blob/main/certificates/tochka-sborki-2026.pdf)
 
-## 📌 Проекты
-
-| Проект | О чём |
-|---|---|
-| [**ml_study**](https://github.com/Shamil65/ml_study) | Алгоритмы машинного обучения с нуля, теория и конспекты |
-| [**Algorithms**](https://github.com/Shamil65/Algorithms) | Решения задач по алгоритмам на Python |
-
 ## 📬 Связь
 
 Пишите в [Telegram](https://t.me/shamil3310): отвечу на вопросы по проектам и открыт к предложениям по ML и работе с данными.
