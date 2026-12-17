@@ -48,7 +48,7 @@
 *2026 · «Приоритет 2030» · Кейс «Моделирование свойств битумов» от «Башнефти»*\
 Анализировал лабораторные данные и моделировал свойства битума, чтобы подобрать состав добавок под несколько требований.
 
-[Репозиторий](https://github.com/Shamil65/Chemistry-Hackathon) · [Анонс УГНТУ](https://t.me/usptu_official/30908)
+[Репозиторий](https://github.com/Shamil65/Chemistry-Hackathon) · [Анонс УГНТУ](https://t.me/usptu_official/30908) · [Диплом](certificates/diplom-usptu-engineering-hackathon-2026.pdf)
 
 ### Диплом I степени · Конференция УГНТУ
 
