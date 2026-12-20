@@ -59,7 +59,7 @@
 
 [Репозиторий](https://github.com/Shamil65/Chemistry-Hackathon) · [Анонс УГНТУ](https://t.me/usptu_official/30908) · [Диплом](https://github.com/Shamil65/Shamil65/blob/main/certificates/diplom-usptu-engineering-hackathon-2026.pdf)
 
-### Диплом I степени · Конференция УГНТУ
+### 🏅 Диплом I степени · Конференция УГНТУ
 
 *2026 · «Актуальные проблемы науки и техники»*\
 Руководил командой из трёх человек и представил доклад о детекции оружия с помощью YOLOv8.
