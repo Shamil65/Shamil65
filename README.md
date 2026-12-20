@@ -1,25 +1,15 @@
-<div align="center">
+![Шамиль Зиганшин · Уфа · ML / Data Science / Computer Vision · SVM / z = x₁² + x₂²](SVM-21.png)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:8b5cf6&height=150&section=header&text=%D0%97%D0%B8%D0%B3%D0%B0%D0%BD%D1%88%D0%B8%D0%BD%20%D0%A8%D0%B0%D0%BC%D0%B8%D0%BB%D1%8C&fontSize=44&fontColor=ffffff&fontAlignY=34&desc=ML%20%C2%B7%20Data%20Science%20%C2%B7%20Computer%20Vision&descSize=18&descAlignY=52" alt="banner">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=8B5CF6&center=true&vCenter=true&width=700&height=36&lines=ML+%2F+Data+Science+%2F+CV;1-%D0%B5+%D0%BC%D0%B5%D1%81%D1%82%D0%BE+%C2%B7+%D0%A5%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD+%C2%AB%D0%9A%D0%B8%D0%B1%D0%B5%D1%80+102%C2%BB;1-%D0%B5+%D0%BC%D0%B5%D1%81%D1%82%D0%BE+%C2%B7+%D0%98%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%85%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD+%D0%A3%D0%93%D0%9D%D0%A2%D0%A3;%D0%94%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC+I+%D1%81%D1%82%D0%B5%D0%BF%D0%B5%D0%BD%D0%B8+%C2%B7+%D0%9A%D0%BE%D0%BD%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D0%B8%D1%8F+%D0%A3%D0%93%D0%9D%D0%A2%D0%A3;%D0%A4%D0%B8%D0%BD%D0%B0%D0%BB%D0%B8%D1%81%D1%82+%D1%85%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD%D0%B0+%C2%AB%D0%A2%D0%BE%D1%87%D0%BA%D0%B0+%D1%81%D0%B1%D0%BE%D1%80%D0%BA%D0%B8%C2%BB;LLM+%C2%B7+RAG+%C2%B7+Embeddings;%D0%9F%D0%B8%D1%88%D1%83+%D0%B0%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC%D1%8B+ML+%D1%81+%D0%BD%D1%83%D0%BB%D1%8F" alt="typing">
+<p align="center">
+  <picture>
+    <source media="(max-width: 740px)" srcset="stack-mobile.svg">
+    <img src="stack.svg" alt="Python, pandas, NumPy, SQL, Power BI, Airflow, Docker, scikit-learn, XGBoost, LightGBM, CatBoost, YOLOv8, OpenCV">
+  </picture>
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![XGBoost](https://img.shields.io/badge/XGBoost-1A6BB5?style=flat-square&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-2E8B57?style=flat-square&logoColor=white)
-![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square&logoColor=black)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-00B3B3?style=flat-square&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-
-[![Telegram](https://img.shields.io/badge/Telegram-@shamil3310-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/shamil3310)
-
-</div>
+<p align="center">
+  <a href="https://t.me/shamil3310"><strong>Telegram · @shamil3310</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Shamil65/Shamil65/blob/main/resume/shamil-ziganshin-ml-ds-ru.pdf"><strong>Резюме PDF</strong></a>
+</p>
 
 ## 👋 Обо мне
 
@@ -36,7 +26,7 @@
 
 ## 💼 Опыт работы
 
-[Резюме (PDF)](resume/shamil-ziganshin-ml-ds-ru.pdf)
+[Резюме (PDF)](https://github.com/Shamil65/Shamil65/blob/main/resume/shamil-ziganshin-ml-ds-ru.pdf)
 
 ### 📊 Аналитик данных
 
@@ -67,14 +57,14 @@
 *2026 · «Приоритет 2030» · Кейс «Моделирование свойств битумов» от «Башнефти»*\
 Анализировал лабораторные данные и моделировал свойства битума, чтобы подобрать состав добавок под несколько требований.
 
-[Репозиторий](https://github.com/Shamil65/Chemistry-Hackathon) · [Анонс УГНТУ](https://t.me/usptu_official/30908) · [Диплом](certificates/diplom-usptu-engineering-hackathon-2026.pdf)
+[Репозиторий](https://github.com/Shamil65/Chemistry-Hackathon) · [Анонс УГНТУ](https://t.me/usptu_official/30908) · [Диплом](https://github.com/Shamil65/Shamil65/blob/main/certificates/diplom-usptu-engineering-hackathon-2026.pdf)
 
 ### Диплом I степени · Конференция УГНТУ
 
 *2026 · «Актуальные проблемы науки и техники»*\
 Руководил командой из трёх человек и представил доклад о детекции оружия с помощью YOLOv8.
 
-[Репозиторий](https://github.com/Shamil65/weapon-detection-yolov8) · [Демо](https://shamil65.github.io/weapon-detection-yolov8/) · [Диплом](https://github.com/Shamil65/Shamil65/blob/main/certificates/diplom-yolov8-2026.pdf)
+[Репозиторий](https://github.com/Shamil65/weapon-detection-yolov8) · [Диплом](https://github.com/Shamil65/Shamil65/blob/main/certificates/diplom-yolov8-2026.pdf)
 
 ### Топ-10 команд · Продуктовый хакатон «Точка сборки»
 
@@ -83,8 +73,20 @@
 
 [Репозиторий](https://github.com/Shamil65/giga-education-agent) · [Сертификат финалиста](https://github.com/Shamil65/Shamil65/blob/main/certificates/tochka-sborki-2026.pdf)
 
+## Проекты
+
+| Репозиторий | Задача |
+| --- | --- |
+| [ml_study](https://github.com/Shamil65/ml_study) | Реализую алгоритмы машинного обучения с нуля на NumPy, веду конспекты и решаю задачи на Kaggle. |
+| [PumpInspect](https://github.com/Shamil65/PumpInspect) | AR/CV-приложение для осмотра промышленного оборудования и выявления дефектов. |
+| [Chemistry-Hackathon](https://github.com/Shamil65/Chemistry-Hackathon) | Разработка ML-модели для предиктивного анализа влияния модифицирующих добавок на структурно-механические свойства дорожного битума. |
+| [giga-education-agent](https://github.com/Shamil65/giga-education-agent) | ИИ-агент за 2,5 минуты готовит учебную программу с лекциями, тестами и презентациями. |
+| [weapon-detection-yolov8](https://github.com/Shamil65/weapon-detection-yolov8) | «Контур» — система обнаружения оружия на базе YOLOv8 для обеспечения безопасности в общественных местах. |
+| [Algorithms](https://github.com/Shamil65/Algorithms) | Задачи по алгоритмам и структурам данных на Python. |
+| [oilgas-map](https://github.com/Shamil65/oilgas-map) | Учебная карта объектов Башкортостана на вымышленных данных. FastAPI, MySQL и Leaflet. |
+| [selectest-api](https://github.com/Shamil65/selectest-api) | Сбор вакансий Selectel, API на FastAPI и хранение в PostgreSQL. |
+| [agro-price-etl-analytics](https://github.com/Shamil65/agro-price-etl-analytics) | Зимний смог в Кракове. Изучаю источники данных для ETL и анализа. |
+
 ## 📬 Связь
 
 Пишите в [Telegram](https://t.me/shamil3310): отвечу на вопросы по проектам и открыт к предложениям по ML и работе с данными.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:8b5cf6&height=90&section=footer" width="100%" alt="footer">
