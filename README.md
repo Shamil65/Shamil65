@@ -82,6 +82,7 @@
 | [Chemistry-Hackathon](https://github.com/Shamil65/Chemistry-Hackathon) | Разработка ML-модели для предиктивного анализа влияния модифицирующих добавок на структурно-механические свойства дорожного битума. |
 | [giga-education-agent](https://github.com/Shamil65/giga-education-agent) | ИИ-агент за 2,5 минуты готовит учебную программу с лекциями, тестами и презентациями. |
 | [weapon-detection-yolov8](https://github.com/Shamil65/weapon-detection-yolov8) | «Контур» — система обнаружения оружия на базе YOLOv8 для обеспечения безопасности в общественных местах. |
+| [damage-distribution-analysis](https://github.com/Shamil65/damage-distribution-analysis) | По данным 100 отказов газоперекачивающего агрегата сравниваю три распределения ущерба и рассчитываю страховой резерв и выплаты с франшизой на Python. |
 | [Algorithms](https://github.com/Shamil65/Algorithms) | Задачи по алгоритмам и структурам данных на Python. |
 | [oilgas-map](https://github.com/Shamil65/oilgas-map) | Учебная карта объектов Башкортостана на вымышленных данных. FastAPI, MySQL и Leaflet. |
 | [selectest-api](https://github.com/Shamil65/selectest-api) | Сбор вакансий Selectel, API на FastAPI и хранение в PostgreSQL. |
